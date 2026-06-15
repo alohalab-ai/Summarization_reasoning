@@ -1,0 +1,9 @@
+openai>=1.0.0
+tqdm
+rouge-score
+bert-score
+summac
+alignscore
+torch
+transformers
+huggingface_hub

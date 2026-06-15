@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+
+# Generated predictions and metric outputs
+output/
+*_pred.json
+*_summary.json
+rouge_results*.json
+bertscore_results*.json
+
+# Model checkpoints (download separately)
+*.ckpt
+*.bin
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+preview.html
