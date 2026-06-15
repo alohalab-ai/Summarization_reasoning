@@ -1,6 +1,6 @@
 # Understanding LLM Reasoning for Abstractive Summarization
 
-Official code release for our paper on [arXiv:2512.03503](https://arxiv.org/abs/2512.03503).
+Official code release for our ACL 2026 Findings paper on [arXiv:2512.03503](https://arxiv.org/abs/2512.03503).
 
 **Haohan Yuan, Haopeng Zhang** — ALOHA Lab, University of Hawaii at Manoa
 
